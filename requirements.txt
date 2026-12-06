@@ -1,0 +1,8 @@
+sentencepiece>=0.2.0
+tokenizers>=0.19
+datasets>=2.18
+pandas>=2.0
+matplotlib>=3.7
+tiktoken>=0.7
+transformers>=4.44
+pytest>=8.0
